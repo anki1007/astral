@@ -45644,7 +45644,24 @@
     "astroAndTech": -1
    },
    "vol": "quiet",
-   "graded": null,
+   "graded": {
+    "date": "2026-12-02",
+    "o": 50952.0898,
+    "c": 51257.3203,
+    "prevClose": 50935.33,
+    "ccPct": 0.63,
+    "ocPct": 0.6,
+    "dir": 1,
+    "rangePct": 0.94,
+    "results": {
+     "astroOnly": "miss",
+     "techOnly": "miss",
+     "techWithAstroFilter": "miss",
+     "astroAndTech": "miss",
+     "alwaysBullish": "hit",
+     "alwaysNeutral": "miss"
+    }
+   },
    "seq": 5,
    "turns": [
     {
@@ -49906,6 +49923,103 @@
    "daily": []
   },
   {
+   "id": "2026-12-09|DOW",
+   "target": "2026-12-09",
+   "inst": "DOW",
+   "made": "2026-12-03T16:15:50.867Z",
+   "lastClose": 51257.3203,
+   "lastDate": "2026-12-02",
+   "venue": {
+    "place": "New York",
+    "openLocal": 9.5,
+    "hourIST": 20
+   },
+   "astro": {
+    "score": 26,
+    "band": "BULLISH",
+    "volatility": 1.8,
+    "turning": 5.1,
+    "top": [
+     {
+      "sec": "MARS WITH MERCURY",
+      "name": "Mars Square / Kendra (4-10) Mercury",
+      "dir": -1,
+      "w": 1.79
+     },
+     {
+      "sec": "MARS WITH VENUS",
+      "name": "Mars Sextile / Triekadash (3-11) Venus",
+      "dir": 1,
+      "w": 1.63
+     },
+     {
+      "sec": "MERCURY WITH VENUS",
+      "name": "Mercury Semi-Sextile / Dwidwadash (2-12) Venus",
+      "dir": 1,
+      "w": 1.63
+     },
+     {
+      "sec": "DAYS AND THEIR LORDS",
+      "name": "Day lord (Mercury & Rahu) = Nakshatra lord (Mercury)",
+      "dir": 1,
+      "w": 1.6
+     },
+     {
+      "sec": "IMPORTANT COMBINATION BETWEEN DAY AND NAKSHTRA",
+      "name": "Wednesday + Mercury nakshatra (Jyeshtha)",
+      "dir": 1,
+      "w": 1.6
+     }
+    ]
+   },
+   "tech": {
+    "net": -1.5,
+    "dir": -1,
+    "fired": [
+     {
+      "sec": "PURITY OF BREAKOUT",
+      "name": "Closed above the CONFIRMATION breakout level",
+      "dir": 1
+     },
+     {
+      "sec": "CONCEPT OF TOTAL DAY",
+      "name": "Crossed the Total Day High, then broke its Low",
+      "dir": -1
+     },
+     {
+      "sec": "CONCEPT OF TOTAL DAY",
+      "name": "Below the Lows of the last 3 Total Days",
+      "dir": -1
+     }
+    ],
+    "setups": [
+     "Price is sitting on a square / cube level"
+    ],
+    "openAssumed": "last close"
+   },
+   "calls": {
+    "astroOnly": 1,
+    "techOnly": -1,
+    "techWithAstroFilter": 0,
+    "astroAndTech": 0
+   },
+   "vol": "quiet",
+   "graded": null,
+   "seq": 5,
+   "turns": [
+    {
+     "id": "DOW|astral|2026-12-03|2026-12-15|TURN",
+     "source": "astral",
+     "type": "TURN",
+     "from": "2026-12-03",
+     "to": "2026-12-15",
+     "at": "2026-12-07..2026-12-11",
+     "proven": false
+    }
+   ],
+   "daily": []
+  },
+  {
    "id": "2026-12-09|GOLD",
    "target": "2026-12-09",
    "inst": "GOLD",
@@ -53581,7 +53695,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-09|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 18,
+    "chance": 0.4811
+   }
   },
   {
    "source": "astral",
@@ -54785,7 +54904,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-12|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 15,
+    "chance": 0.4315
+   }
   },
   {
    "source": "latlon",
@@ -54821,7 +54945,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-13|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 15,
+    "chance": 0.4315
+   }
   },
   {
    "source": "astral",
@@ -55340,7 +55469,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-14|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 14,
+    "chance": 0.4132
+   }
   },
   {
    "source": "astral",
@@ -56318,7 +56452,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-15|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 12,
+    "chance": 0.3736
+   }
   },
   {
    "source": "latlon",
@@ -56351,7 +56490,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-16|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 12,
+    "chance": 0.3736
+   }
   },
   {
    "source": "astral",
@@ -56703,7 +56847,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-19|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 10,
+    "chance": 0.3289
+   }
   },
   {
    "source": "latlon",
@@ -56734,7 +56883,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-20|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 10,
+    "chance": 0.3289
+   }
   },
   {
    "source": "latlon",
@@ -57126,7 +57280,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-21|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 9,
+    "chance": 0.3046
+   }
   },
   {
    "source": "astral",
@@ -57513,7 +57672,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-22|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 8,
+    "chance": 0.2788
+   }
   },
   {
    "source": "latlon",
@@ -57750,7 +57914,12 @@
     "2026-10-31 Moon latitude starts moving rapidly South (0.934°/day > 0.9°) (book BOTTOM; not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|astral|2026-10-26|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 7,
+    "chance": 0.2511
+   }
   },
   {
    "source": "latlon",
@@ -57778,7 +57947,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-23|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 7,
+    "chance": 0.2511
+   }
   },
   {
    "source": "astral",
@@ -58087,7 +58261,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-26|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 6,
+    "chance": 0.2217
+   }
   },
   {
    "source": "latlon",
@@ -58499,7 +58678,12 @@
     "2026-10-30 Venus rises (combustion ends) in the East (book TURN; not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|astral|2026-10-28|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 5,
+    "chance": 0.1896
+   }
   },
   {
    "source": "astral",
@@ -58567,7 +58751,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-27|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 5,
+    "chance": 0.1896
+   }
   },
   {
    "source": "astral",
@@ -59135,7 +59324,12 @@
     "Mars direct in Cancer + Jupiter direct in Cancer: 31/32 days hit a ≥5% swing, 96.9% vs 44.0% chance, 5 of 9 swings were tops, 4 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-10-28|2026-11-03|TURN",
-   "graded": null
+   "graded": {
+    "status": "miss",
+    "date": "2026-12-02",
+    "sessions": 4,
+    "chance": 0.1557
+   }
   },
   {
    "source": "latlon",
@@ -73655,165 +73849,6 @@
  ],
  "runs": [
   {
-   "at": "2026-10-21T18:28:28.557Z",
-   "target": "2026-10-22",
-   "added": 1,
-   "turnsAdded": 2,
-   "graded": 1,
-   "turnsGraded": 0,
-   "dailyAdded": 0,
-   "dailyGraded": 0,
-   "vrAdded": 0,
-   "errors": [],
-   "targets": {
-    "NIFTY": "2026-10-22",
-    "BANKNIFTY": "2026-10-22",
-    "GOLD": "2026-10-22",
-    "SILVER": "2026-10-22",
-    "CRUDE": "2026-10-22",
-    "COPPER": "2026-10-22",
-    "NATGAS": "2026-10-22",
-    "DOW": "2026-10-22",
-    "SPX": "2026-09-21",
-    "NASDAQ": "2026-09-21"
-   },
-   "ms": {
-    "NIFTY": {
-     "astral": 28390,
-     "latlon": 21150,
-     "daily": 21057,
-     "vr": 14504
-    },
-    "BANKNIFTY": {
-     "astral": 703,
-     "latlon": 1940,
-     "daily": 1963,
-     "vr": 14537
-    },
-    "GOLD": {
-     "astral": 674,
-     "latlon": 1628,
-     "daily": 23607,
-     "vr": 282
-    },
-    "SILVER": {
-     "astral": 679,
-     "latlon": 1885,
-     "daily": 2353,
-     "vr": 252
-    },
-    "CRUDE": {
-     "astral": 684,
-     "latlon": 2484,
-     "daily": 2197,
-     "vr": 333
-    },
-    "COPPER": {
-     "astral": 678,
-     "latlon": 2037,
-     "daily": 2698,
-     "vr": 329
-    },
-    "NATGAS": {
-     "astral": 679,
-     "latlon": 2189,
-     "daily": 2748,
-     "vr": 299
-    },
-    "DOW": {
-     "astral": 2859,
-     "latlon": 2453,
-     "daily": 2418,
-     "vr": 341
-    },
-    "SPX": {
-     "astral": 742,
-     "latlon": 2039,
-     "daily": 3285,
-     "vr": 355
-    },
-    "NASDAQ": {
-     "astral": 755,
-     "latlon": 2197,
-     "daily": 3209,
-     "vr": 342
-    }
-   },
-   "ahead": 5,
-   "aheadTargets": {
-    "NIFTY": [
-     "2026-10-22",
-     "2026-10-23",
-     "2026-10-26",
-     "2026-10-27",
-     "2026-10-28"
-    ],
-    "BANKNIFTY": [
-     "2026-10-22",
-     "2026-10-23",
-     "2026-10-26",
-     "2026-10-27",
-     "2026-10-28"
-    ],
-    "GOLD": [
-     "2026-10-22",
-     "2026-10-23",
-     "2026-10-26",
-     "2026-10-27",
-     "2026-10-28"
-    ],
-    "SILVER": [
-     "2026-10-22",
-     "2026-10-23",
-     "2026-10-26",
-     "2026-10-27",
-     "2026-10-28"
-    ],
-    "CRUDE": [
-     "2026-10-22",
-     "2026-10-23",
-     "2026-10-26",
-     "2026-10-27",
-     "2026-10-28"
-    ],
-    "COPPER": [
-     "2026-10-22",
-     "2026-10-23",
-     "2026-10-26",
-     "2026-10-27",
-     "2026-10-28"
-    ],
-    "NATGAS": [
-     "2026-10-22",
-     "2026-10-23",
-     "2026-10-26",
-     "2026-10-27",
-     "2026-10-28"
-    ],
-    "DOW": [
-     "2026-10-22",
-     "2026-10-23",
-     "2026-10-26",
-     "2026-10-27",
-     "2026-10-28"
-    ],
-    "SPX": [
-     "2026-09-21",
-     "2026-09-22",
-     "2026-09-23",
-     "2026-09-24",
-     "2026-09-25"
-    ],
-    "NASDAQ": [
-     "2026-09-21",
-     "2026-09-22",
-     "2026-09-23",
-     "2026-09-24",
-     "2026-09-25"
-    ]
-   }
-  },
-  {
    "at": "2026-10-22T16:02:51.733Z",
    "target": "2026-10-23",
    "added": 7,
@@ -83177,6 +83212,165 @@
      "2026-12-04",
      "2026-12-07",
      "2026-12-08"
+    ],
+    "SPX": [
+     "2026-09-21",
+     "2026-09-22",
+     "2026-09-23",
+     "2026-09-24",
+     "2026-09-25"
+    ],
+    "NASDAQ": [
+     "2026-09-21",
+     "2026-09-22",
+     "2026-09-23",
+     "2026-09-24",
+     "2026-09-25"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-03T16:15:50.867Z",
+   "target": "2026-12-04",
+   "added": 1,
+   "turnsAdded": 0,
+   "graded": 1,
+   "turnsGraded": 16,
+   "dailyAdded": 0,
+   "dailyGraded": 0,
+   "vrAdded": 0,
+   "errors": [],
+   "targets": {
+    "NIFTY": "2026-12-04",
+    "BANKNIFTY": "2026-12-04",
+    "GOLD": "2026-12-04",
+    "SILVER": "2026-12-04",
+    "CRUDE": "2026-12-04",
+    "COPPER": "2026-12-04",
+    "NATGAS": "2026-12-04",
+    "DOW": "2026-12-03",
+    "SPX": "2026-09-21",
+    "NASDAQ": "2026-09-21"
+   },
+   "ms": {
+    "NIFTY": {
+     "astral": 36871,
+     "latlon": 28213,
+     "daily": 28591,
+     "vr": 18848
+    },
+    "BANKNIFTY": {
+     "astral": 851,
+     "latlon": 2670,
+     "daily": 2682,
+     "vr": 358
+    },
+    "GOLD": {
+     "astral": 811,
+     "latlon": 2269,
+     "daily": 2820,
+     "vr": 366
+    },
+    "SILVER": {
+     "astral": 832,
+     "latlon": 2980,
+     "daily": 2531,
+     "vr": 330
+    },
+    "CRUDE": {
+     "astral": 836,
+     "latlon": 2637,
+     "daily": 3268,
+     "vr": 416
+    },
+    "COPPER": {
+     "astral": 823,
+     "latlon": 2647,
+     "daily": 3315,
+     "vr": 372
+    },
+    "NATGAS": {
+     "astral": 825,
+     "latlon": 3599,
+     "daily": 2979,
+     "vr": 389
+    },
+    "DOW": {
+     "astral": 3542,
+     "latlon": 2495,
+     "daily": 3749,
+     "vr": 433
+    },
+    "SPX": {
+     "astral": 895,
+     "latlon": 3235,
+     "daily": 2995,
+     "vr": 396
+    },
+    "NASDAQ": {
+     "astral": 909,
+     "latlon": 2859,
+     "daily": 4045,
+     "vr": 395
+    }
+   },
+   "ahead": 5,
+   "aheadTargets": {
+    "NIFTY": [
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10"
+    ],
+    "BANKNIFTY": [
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10"
+    ],
+    "GOLD": [
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10"
+    ],
+    "SILVER": [
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10"
+    ],
+    "CRUDE": [
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10"
+    ],
+    "COPPER": [
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10"
+    ],
+    "NATGAS": [
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10"
+    ],
+    "DOW": [
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09"
     ],
     "SPX": [
      "2026-09-21",
