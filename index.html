@@ -5196,7 +5196,7 @@ window.mktSwitchSide=mktSwitchSide;
 // NAV
 // ═══════════════════════════════════════════════════════════════════
 function rNav(){
-  const tabs=[['overview','▦ Overview'],['astral','✦ Astral Forecast'],['dayfc','☉ Day Forecast'],['panchak','◔ Panchak'],['shar','⟐ Shar'],['kranti','◓ Kranti'],['transit','⊞ Transit Cal'],['kundali','◇ Natal·Intraday'],['bhav','⌂ Bhav Phal'],['rulebook','⚜ Rule Book'],['ashtaka','⊡ Ashtakavarga'],['vr','★ Vyapaar Ratna'],['rules','⚖ Astro Rules'],['kp','⊕ KP Planets'],['charts','◈ D1·D9'],['sbc','⬡ SBC Grid'],['planlat','🪐 Planet Lat'],['planlon','🛰 Planet Lon'],['timing','⏱ 15-min Timing'],['gann','⌇ Gann SQ9'],['sector','◭ Sector Forecast']];
+  const tabs=[['overview','▦ Overview'],['astral','✦ Astral Forecast'],['dayfc','☉ Day Forecast'],['panchak','◔ Panchak'],['bhadra','☋ Bhadra'],['shar','⟐ Shar'],['kranti','◓ Kranti'],['transit','⊞ Transit Cal'],['kundali','◇ Natal·Intraday'],['bhav','⌂ Bhav Phal'],['rulebook','⚜ Rule Book'],['ashtaka','⊡ Ashtakavarga'],['vr','★ Vyapaar Ratna'],['rules','⚖ Astro Rules'],['kp','⊕ KP Planets'],['charts','◈ D1·D9'],['sbc','⬡ SBC Grid'],['planlat','🪐 Planet Lat'],['planlon','🛰 Planet Lon'],['timing','⏱ 15-min Timing'],['gann','⌇ Gann SQ9'],['sector','◭ Sector Forecast']];
   const closeRow=`<div style="display:flex;align-items:center;justify-content:space-between;padding:8px 12px 8px 14px;border-bottom:1px solid var(--bd);background:var(--bg1);flex-shrink:0">
     <span style="font-size:11.5px;color:var(--tx3);letter-spacing:.08em">MENU</span>
     <button onclick="closeNav()" style="background:none;border:none;color:var(--tx2);font-size:20px;line-height:1;cursor:pointer;padding:2px 6px">✕</button>
@@ -5216,7 +5216,7 @@ window.navGo=navGo;
 addEventListener('hashchange',()=>{ const m=/[#&]tab=([a-z0-9]+)/i.exec(location.hash||''); if(m && m[1]!==S.tab) gs({tab:m[1]}); });
 
 function rMain(){
-  const fns={overview:tOverview,forecast:tREForecast,backtest:tREBacktest,fwd:tFwd,upcoming:tUpcoming,cal:tCalendar,aspects:tAspects,astral:tAstral,dayfc:tDayForecast,shar:()=>tSharParivartan('shar'),kranti:()=>tSharParivartan('kranti'),transit:tTransit,kundali:tKundali,bhav:tBhavphal,rulebook:tRuleBook,ashtaka:tAshtaka,vr:tVR,rules:tRules,kp:tKP,charts:tCharts,sbc:tSBC,planlat:tPlanetLat,planlon:tPlanetLon,timing:tTiming,gann:tGann,panchak:tPanchak,sector:tSector};
+  const fns={overview:tOverview,forecast:tREForecast,backtest:tREBacktest,fwd:tFwd,upcoming:tUpcoming,cal:tCalendar,aspects:tAspects,astral:tAstral,dayfc:tDayForecast,shar:()=>tSharParivartan('shar'),kranti:()=>tSharParivartan('kranti'),transit:tTransit,kundali:tKundali,bhav:tBhavphal,rulebook:tRuleBook,ashtaka:tAshtaka,vr:tVR,rules:tRules,kp:tKP,charts:tCharts,sbc:tSBC,planlat:tPlanetLat,planlon:tPlanetLon,timing:tTiming,gann:tGann,panchak:tPanchak,bhadra:tBhadra,sector:tSector};
   document.getElementById('MAIN').innerHTML=(fns[S.tab]||tOverview)();
   if(S.tab==='sbc'&&S.sbcMode!=='bt') setTimeout(sbcFetchMonthlyPrice,100);
   collapsibleInit();
@@ -22549,6 +22549,36 @@ const SR_FWD_MEMO=new Map();
 function srRowsAt(ds,t,ay){ const k=ds+'|'+t+'|'+ay; if(SR_FWD_MEMO.has(k)) return SR_FWD_MEMO.get(k);
   const rows=computeSectorRows(computeAll(ds,t,ay)); SR_FWD_MEMO.set(k,rows); if(SR_FWD_MEMO.size>12) SR_FWD_MEMO.delete(SR_FWD_MEMO.keys().next().value); return rows; }
 function srTradingShift(ds,n){ let d=sectorAddDays(ds,n); for(let g=0;g<3;g++){ const dow=new Date(d+'T00:00:00').getDay(); if(dow===0||dow===6) d=sectorAddDays(d,1); else break; } return d; }
+// ── BHADRA tab (Vishti karana) ─────────────────────────────────────────
+// Current state, next windows, and the backtest verdict. Backtest: no edge (see the Excel workbook).
+function tBhadra(){
+  const D=DATA; if(!D) return '<div class="pnl"><div class="pb">Loading…</div></div>';
+  const sr=sunriseSunset(S.date);
+  const cur=computeBhadra(S.date, sr.rise, D.ay, sr.set);
+  const lbl=b=> b.active
+    ? `<b style="color:var(--tx1)">${b.typeLabel}</b> · ${b.loka} Bhadra · ${b.phase} · window ${b.windowTxt} IST · net <b>${b.net>0?'POSITIVE':b.net<0?'NEGATIVE':'mixed'}</b>`
+    : 'No Bhadra (no Vishti karana) on this date.';
+  const curCard=`<div class="pnl"><div class="ph"><span class="dot"></span>BHADRA — ${S.date}</div>
+    <div class="pb" style="padding:10px 12px">${lbl(cur)}</div>
+    <div style="padding:0 12px 10px;font-size:10.5px;color:var(--tx3)">Sunrise ${mtt(sr.rise)} · sunset ${mtt(sr.set)} (computed for this place). Day/Night from karana parity; Swarga/Prithvi/Patala from the Moon's sign at the start.</div></div>`;
+  // next 45 days of windows (rule-based, same engine as the day view)
+  const rows=[];
+  const d0=new Date(S.date+'T00:00:00');
+  for(let i=0;i<45;i++){
+    const d=new Date(d0.getTime()+i*864e5), ds=d.toISOString().slice(0,10);
+    const s=sunriseSunset(ds); const b=computeBhadra(ds, s.rise, D.ay, s.set);
+    if(b.active) rows.push(`<tr><td>${ds}</td><td>${['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][d.getDay()]}</td><td>${b.typeLabel}</td><td>${b.loka}</td><td>${b.phase}</td><td>${b.windowTxt}</td><td>${b.net>0?'POS':b.net<0?'NEG':'MIX'}</td></tr>`);
+  }
+  const nextCard=`<div class="pnl"><div class="ph"><span class="dot"></span>NEXT 45 DAYS — Bhadra windows</div>
+    <div class="ts"><table class="tbl"><thead><tr><th>Date</th><th>Day</th><th>Type</th><th>Loka</th><th>Phase</th><th>Window (IST)</th><th>Net</th></tr></thead><tbody>
+    ${rows.join('')||'<tr><td colspan="7">No Bhadra in the next 45 days.</td></tr>'}</tbody></table></div></div>`;
+  const verdict=`<div class="pnl"><div class="ph"><span class="dot"></span>BACKTEST VERDICT — 2000–2026, NIFTY and 22 indices</div>
+    <div class="pb" style="padding:10px 12px;font-size:12px;color:var(--tx2);line-height:1.6">
+      <b style="color:var(--tx1)">No edge.</b> No Bhadra type passes the walk-forward test after Bonferroni correction (756 tests, threshold p &lt; 6.3e-5). NIFTY up-day rate: Bhadra days 52.3%, no-Bhadra days 55.3%, baseline 53.9%.
+      Trend changes around Bhadra start and end sit at the baseline rate (9.7%) at every offset from −3 to +3 days. Minute-level timing on NIFTY and BANK NIFTY (2015–2026) shows no tradeable edge.
+      The net POS / NEG / MIX label is shown for reference only; it is not a forecast.</div></div>`;
+  return curCard+verdict+nextCard;
+}
 function tSector(){
   const D=DATA; const SP=sectorPlanetScores(D); const sc=SP.scores;
   const PCf=(typeof PC!=='undefined')?PC:{};
