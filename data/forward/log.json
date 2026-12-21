@@ -58637,7 +58637,24 @@
     "astroAndTech": 0
    },
    "vol": "normal",
-   "graded": null,
+   "graded": {
+    "date": "2026-12-21",
+    "o": 49717.3281,
+    "c": 49799.0508,
+    "prevClose": 49574.63,
+    "ccPct": 0.45,
+    "ocPct": 0.16,
+    "dir": 1,
+    "rangePct": 0.56,
+    "results": {
+     "astroOnly": "aside",
+     "techOnly": "aside",
+     "techWithAstroFilter": "aside",
+     "astroAndTech": "aside",
+     "alwaysBullish": "hit",
+     "alwaysNeutral": "miss"
+    }
+   },
    "seq": 5,
    "turns": [
     {
@@ -62901,6 +62918,107 @@
     },
     {
      "id": "CRUDE|astral|2026-12-24|2026-12-31|TURN",
+     "source": "astral",
+     "type": "TURN",
+     "from": "2026-12-24",
+     "to": "2026-12-31",
+     "at": "2026-12-27..2026-12-29",
+     "proven": false
+    }
+   ],
+   "daily": []
+  },
+  {
+   "id": "2026-12-28|DOW",
+   "target": "2026-12-28",
+   "inst": "DOW",
+   "made": "2026-12-21T22:08:42.100Z",
+   "lastClose": 49799.0508,
+   "lastDate": "2026-12-21",
+   "venue": {
+    "place": "New York",
+    "openLocal": 9.5,
+    "hourIST": 20
+   },
+   "astro": {
+    "score": -34,
+    "band": "BEARISH",
+    "volatility": 0.5,
+    "turning": 6.2,
+    "top": [
+     {
+      "sec": "VENUS WITH RAHU / KETU",
+      "name": "Venus Square / Kendra (4-10) Rahu",
+      "dir": -1,
+      "w": 2.12
+     },
+     {
+      "sec": "VEDH AS PER SBC / BENEFIC-MALEFIC OF VEDH",
+      "name": "Jupiter Right-Vedh: Magha → Ashlesha (MUTUAL — Strong)",
+      "dir": -1,
+      "w": 1.8
+     },
+     {
+      "sec": "IMPORTANT COMBINATION BETWEEN DAY AND NAKSHTRA",
+      "name": "Monday + Venus nakshatra (P.Phalguni)",
+      "dir": -1,
+      "w": 1.6
+     },
+     {
+      "sec": "MANY IMPORTANT OBSERVATION",
+      "name": "Krishna Shashthi shorter than the nakshatra",
+      "dir": -1,
+      "w": 1.6
+     },
+     {
+      "sec": "MERCURY WITH VENUS",
+      "name": "Mercury Sextile / Triekadash (3-11) Venus",
+      "dir": 1,
+      "w": 1.5
+     }
+    ]
+   },
+   "tech": {
+    "net": 0.5,
+    "dir": 1,
+    "fired": [
+     {
+      "sec": "IMPORTANCE OF TWO CANDLE SMA",
+      "name": "Opened AND closed ABOVE the 2-candle SMA",
+      "dir": -1
+     },
+     {
+      "sec": "CONCEPT OF TOTAL DAY",
+      "name": "Breached the Total Day Low, then crossed its High",
+      "dir": 1
+     }
+    ],
+    "setups": [
+     "Price is sitting on a square / cube level"
+    ],
+    "openAssumed": "last close"
+   },
+   "calls": {
+    "astroOnly": -1,
+    "techOnly": 1,
+    "techWithAstroFilter": 0,
+    "astroAndTech": 0
+   },
+   "vol": "quiet",
+   "graded": null,
+   "seq": 5,
+   "turns": [
+    {
+     "id": "DOW|astral|2026-12-17|2026-12-28|TURN",
+     "source": "astral",
+     "type": "TURN",
+     "from": "2026-12-22",
+     "to": "2026-12-28",
+     "at": "2026-12-21..2026-12-24",
+     "proven": false
+    },
+    {
+     "id": "DOW|astral|2026-12-24|2026-12-31|TURN",
      "source": "astral",
      "type": "TURN",
      "from": "2026-12-24",
@@ -81138,7 +81256,21 @@
     "Jupiter N-rising + Saturn retro in Pisces: 23/116 days hit a ≥5% swing, 19.8% vs 10.1% chance, 3 of 5 swings were tops, 3 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-12-03|2026-12-16|TURN",
-   "graded": null
+   "graded": {
+    "status": "hit",
+    "date": "2026-12-21",
+    "sessions": 10,
+    "chance": 0.3304,
+    "pivot": {
+     "date": "2026-12-16",
+     "price": 47513.97,
+     "movePct": 5.09,
+     "type": "BOTTOM",
+     "cls": "MINOR"
+    },
+    "typeRight": null,
+    "majorRight": null
+   }
   },
   {
    "source": "latlon",
@@ -81170,7 +81302,21 @@
     "Jupiter N-rising + Saturn retro in Pisces: 23/116 days hit a ≥5% swing, 19.8% vs 10.1% chance, 3 of 5 swings were tops, 3 major (not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|latlon|2026-12-03|2026-12-17|TURN",
-   "graded": null
+   "graded": {
+    "status": "hit",
+    "date": "2026-12-21",
+    "sessions": 11,
+    "chance": 0.3533,
+    "pivot": {
+     "date": "2026-12-16",
+     "price": 47513.97,
+     "movePct": 5.09,
+     "type": "BOTTOM",
+     "cls": "MINOR"
+    },
+    "typeRight": null,
+    "majorRight": null
+   }
   },
   {
    "source": "astral",
@@ -82648,7 +82794,21 @@
     "2026-12-14 Moon latitude crosses 0° South→North (book TOP; not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|astral|2026-12-10|2026-12-16|TURN",
-   "graded": null
+   "graded": {
+    "status": "hit",
+    "date": "2026-12-21",
+    "sessions": 5,
+    "chance": 0.1905,
+    "pivot": {
+     "date": "2026-12-16",
+     "price": 47513.97,
+     "movePct": 5.09,
+     "type": "BOTTOM",
+     "cls": "MINOR"
+    },
+    "typeRight": null,
+    "majorRight": null
+   }
   },
   {
    "source": "astral",
@@ -82675,7 +82835,21 @@
     "2026-12-15 Panchak starts (Moon enters Dhanishtha pada 3) (book TURN; not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|astral|2026-12-10|2026-12-17|TURN",
-   "graded": null
+   "graded": {
+    "status": "hit",
+    "date": "2026-12-21",
+    "sessions": 6,
+    "chance": 0.2228,
+    "pivot": {
+     "date": "2026-12-16",
+     "price": 47513.97,
+     "movePct": 5.09,
+     "type": "BOTTOM",
+     "cls": "MINOR"
+    },
+    "typeRight": null,
+    "majorRight": null
+   }
   },
   {
    "source": "astral",
@@ -82703,7 +82877,21 @@
     "2026-12-16 Sagittarius Sankranti — the last ten days of the solar month set the trend / range (book TURN; not proven — past hits ≈ random chance)"
    ],
    "id": "DOW|astral|2026-12-10|2026-12-18|TURN",
-   "graded": null
+   "graded": {
+    "status": "hit",
+    "date": "2026-12-21",
+    "sessions": 7,
+    "chance": 0.2524,
+    "pivot": {
+     "date": "2026-12-16",
+     "price": 47513.97,
+     "movePct": 5.09,
+     "type": "BOTTOM",
+     "cls": "MINOR"
+    },
+    "typeRight": null,
+    "majorRight": null
+   }
   },
   {
    "source": "astral",
@@ -86556,6 +86744,33 @@
   },
   {
    "source": "latlon",
+   "inst": "DOW",
+   "made": "2026-12-21T22:08:42.100Z",
+   "asOf": "2026-12-21",
+   "at": "2026-12-22..2026-12-23",
+   "from": "2026-12-22",
+   "to": "2026-12-25",
+   "rawFrom": "2026-12-18",
+   "rawTo": "2026-12-25",
+   "type": "TURN",
+   "edge": false,
+   "pick": "top score (not proven — past hits ≈ random chance)",
+   "score": 30.2,
+   "days": [
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "reasons": [
+    "state label BOTTOM (not proven — past hits ≈ random chance)",
+    "Saturn S-rising + Mars direct in Leo: 23/56 days hit a ≥5% swing, 41.1% vs 17.3% chance, 2 of 5 swings were tops, 0 major (not proven — past hits ≈ random chance)",
+    "Jupiter N-rising + Mars direct in Leo: 45/102 days hit a ≥5% swing, 44.1% vs 26.7% chance, 6 of 11 swings were tops, 4 major",
+    "Mercury direct in Scorpio combust + Rahu retro in Capricorn: 15/23 days hit a ≥5% swing, 65.2% vs 30.8% chance, 2 of 5 swings were tops, 2 major (not proven — past hits ≈ random chance)"
+   ],
+   "id": "DOW|latlon|2026-12-18|2026-12-25|TURN",
+   "graded": null
+  },
+  {
+   "source": "latlon",
    "inst": "NATGAS",
    "made": "2026-12-21T20:21:54.356Z",
    "asOf": "2026-12-21",
@@ -90122,6 +90337,31 @@
   },
   {
    "source": "astral",
+   "inst": "DOW",
+   "made": "2026-12-21T22:08:42.100Z",
+   "asOf": "2026-12-21",
+   "at": "2027-01-30..2027-02-01",
+   "from": "2027-01-28",
+   "to": "2027-02-03",
+   "rawFrom": "2027-01-28",
+   "rawTo": "2027-02-03",
+   "type": "TURN",
+   "edge": false,
+   "hist": {
+    "n": 1788,
+    "rate": 0.464,
+    "base": 0.462
+   },
+   "reasons": [
+    "2027-01-30 Moon latitude at its southern extreme (−5.28°), turning North (book TOP; not proven — past hits ≈ random chance)",
+    "2027-02-01 Mercury latitude starts moving rapidly North (0.226°/day > 0.22°) (book TOP; not proven — past hits ≈ random chance)",
+    "2027-02-01 Mercury latitude crosses 0° South→North (book TOP; not proven — past hits ≈ random chance)"
+   ],
+   "id": "DOW|astral|2027-01-28|2027-02-03|TURN",
+   "graded": null
+  },
+  {
+   "source": "astral",
    "inst": "GOLD",
    "made": "2026-12-21T20:21:54.356Z",
    "asOf": "2026-12-21",
@@ -90222,165 +90462,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-06T20:26:04.134Z",
-   "target": "2026-11-09",
-   "added": 1,
-   "turnsAdded": 1,
-   "graded": 1,
-   "turnsGraded": 1,
-   "dailyAdded": 0,
-   "dailyGraded": 0,
-   "vrAdded": 0,
-   "errors": [],
-   "targets": {
-    "NIFTY": "2026-11-09",
-    "BANKNIFTY": "2026-11-09",
-    "GOLD": "2026-11-09",
-    "SILVER": "2026-11-09",
-    "CRUDE": "2026-11-09",
-    "COPPER": "2026-11-09",
-    "NATGAS": "2026-11-09",
-    "DOW": "2026-11-09",
-    "SPX": "2026-09-21",
-    "NASDAQ": "2026-09-21"
-   },
-   "ms": {
-    "NIFTY": {
-     "astral": 20397,
-     "latlon": 15266,
-     "daily": 22484,
-     "vr": 10414
-    },
-    "BANKNIFTY": {
-     "astral": 615,
-     "latlon": 1665,
-     "daily": 1539,
-     "vr": 188
-    },
-    "GOLD": {
-     "astral": 580,
-     "latlon": 1312,
-     "daily": 1659,
-     "vr": 225
-    },
-    "SILVER": {
-     "astral": 579,
-     "latlon": 1622,
-     "daily": 1360,
-     "vr": 194
-    },
-    "CRUDE": {
-     "astral": 571,
-     "latlon": 1403,
-     "daily": 1754,
-     "vr": 212
-    },
-    "COPPER": {
-     "astral": 563,
-     "latlon": 1344,
-     "daily": 1784,
-     "vr": 209
-    },
-    "NATGAS": {
-     "astral": 593,
-     "latlon": 1507,
-     "daily": 1947,
-     "vr": 218
-    },
-    "DOW": {
-     "astral": 2024,
-     "latlon": 1775,
-     "daily": 1515,
-     "vr": 210
-    },
-    "SPX": {
-     "astral": 623,
-     "latlon": 1274,
-     "daily": 2069,
-     "vr": 226
-    },
-    "NASDAQ": {
-     "astral": 645,
-     "latlon": 1855,
-     "daily": 1590,
-     "vr": 247
-    }
-   },
-   "ahead": 5,
-   "aheadTargets": {
-    "NIFTY": [
-     "2026-11-09",
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13"
-    ],
-    "BANKNIFTY": [
-     "2026-11-09",
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13"
-    ],
-    "GOLD": [
-     "2026-11-09",
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13"
-    ],
-    "SILVER": [
-     "2026-11-09",
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13"
-    ],
-    "CRUDE": [
-     "2026-11-09",
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13"
-    ],
-    "COPPER": [
-     "2026-11-09",
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13"
-    ],
-    "NATGAS": [
-     "2026-11-09",
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13"
-    ],
-    "DOW": [
-     "2026-11-09",
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13"
-    ],
-    "SPX": [
-     "2026-09-21",
-     "2026-09-22",
-     "2026-09-23",
-     "2026-09-24",
-     "2026-09-25"
-    ],
-    "NASDAQ": [
-     "2026-09-21",
-     "2026-09-22",
-     "2026-09-23",
-     "2026-09-24",
-     "2026-09-25"
-    ]
-   }
-  },
   {
    "at": "2026-11-09T21:30:15.087Z",
    "target": "2026-11-10",
@@ -99745,6 +99826,165 @@
      "2026-12-23",
      "2026-12-24",
      "2026-12-25"
+    ],
+    "SPX": [
+     "2026-09-21",
+     "2026-09-22",
+     "2026-09-23",
+     "2026-09-24",
+     "2026-09-25"
+    ],
+    "NASDAQ": [
+     "2026-09-21",
+     "2026-09-22",
+     "2026-09-23",
+     "2026-09-24",
+     "2026-09-25"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-21T22:08:42.100Z",
+   "target": "2026-12-22",
+   "added": 1,
+   "turnsAdded": 2,
+   "graded": 1,
+   "turnsGraded": 5,
+   "dailyAdded": 0,
+   "dailyGraded": 0,
+   "vrAdded": 0,
+   "errors": [],
+   "targets": {
+    "NIFTY": "2026-12-22",
+    "BANKNIFTY": "2026-12-22",
+    "GOLD": "2026-12-22",
+    "SILVER": "2026-12-22",
+    "CRUDE": "2026-12-22",
+    "COPPER": "2026-12-22",
+    "NATGAS": "2026-12-22",
+    "DOW": "2026-12-22",
+    "SPX": "2026-09-21",
+    "NASDAQ": "2026-09-21"
+   },
+   "ms": {
+    "NIFTY": {
+     "astral": 35522,
+     "latlon": 26885,
+     "daily": 26718,
+     "vr": 18155
+    },
+    "BANKNIFTY": {
+     "astral": 838,
+     "latlon": 2745,
+     "daily": 2635,
+     "vr": 326
+    },
+    "GOLD": {
+     "astral": 771,
+     "latlon": 2284,
+     "daily": 2853,
+     "vr": 347
+    },
+    "SILVER": {
+     "astral": 813,
+     "latlon": 2947,
+     "daily": 2536,
+     "vr": 341
+    },
+    "CRUDE": {
+     "astral": 792,
+     "latlon": 2677,
+     "daily": 3359,
+     "vr": 419
+    },
+    "COPPER": {
+     "astral": 774,
+     "latlon": 2604,
+     "daily": 3510,
+     "vr": 368
+    },
+    "NATGAS": {
+     "astral": 790,
+     "latlon": 3622,
+     "daily": 2880,
+     "vr": 390
+    },
+    "DOW": {
+     "astral": 3372,
+     "latlon": 2449,
+     "daily": 3760,
+     "vr": 439
+    },
+    "SPX": {
+     "astral": 843,
+     "latlon": 3134,
+     "daily": 3404,
+     "vr": 394
+    },
+    "NASDAQ": {
+     "astral": 873,
+     "latlon": 2748,
+     "daily": 4138,
+     "vr": 401
+    }
+   },
+   "ahead": 5,
+   "aheadTargets": {
+    "NIFTY": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28"
+    ],
+    "BANKNIFTY": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28"
+    ],
+    "GOLD": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28"
+    ],
+    "SILVER": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28"
+    ],
+    "CRUDE": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28"
+    ],
+    "COPPER": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28"
+    ],
+    "NATGAS": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28"
+    ],
+    "DOW": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28"
     ],
     "SPX": [
      "2026-09-21",
