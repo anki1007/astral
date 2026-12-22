@@ -59564,7 +59564,24 @@
     "astroAndTech": -1
    },
    "vol": "quiet",
-   "graded": null,
+   "graded": {
+    "date": "2026-12-22",
+    "o": 49787.2891,
+    "c": 49665.2617,
+    "prevClose": 49799.83,
+    "ccPct": -0.27,
+    "ocPct": -0.25,
+    "dir": -1,
+    "rangePct": 0.65,
+    "results": {
+     "astroOnly": "hit",
+     "techOnly": "hit",
+     "techWithAstroFilter": "hit",
+     "astroAndTech": "hit",
+     "alwaysBullish": "miss",
+     "alwaysNeutral": "miss"
+    }
+   },
    "seq": 4,
    "turns": [
     {
@@ -63922,6 +63939,93 @@
    "turns": [
     {
      "id": "CRUDE|astral|2026-12-24|2026-12-31|TURN",
+     "source": "astral",
+     "type": "TURN",
+     "from": "2026-12-24",
+     "to": "2026-12-31",
+     "at": "2026-12-27..2026-12-29",
+     "proven": false
+    }
+   ],
+   "daily": []
+  },
+  {
+   "id": "2026-12-29|DOW",
+   "target": "2026-12-29",
+   "inst": "DOW",
+   "made": "2026-12-22T20:21:03.405Z",
+   "lastClose": 49665.2617,
+   "lastDate": "2026-12-22",
+   "venue": {
+    "place": "New York",
+    "openLocal": 9.5,
+    "hourIST": 20
+   },
+   "astro": {
+    "score": -24,
+    "band": "BEARISH",
+    "volatility": 0.5,
+    "turning": 6.6,
+    "top": [
+     {
+      "sec": "VENUS WITH RAHU / KETU",
+      "name": "Venus Square / Kendra (4-10) Rahu",
+      "dir": -1,
+      "w": 2.33
+     },
+     {
+      "sec": "VEDH AS PER SBC / BENEFIC-MALEFIC OF VEDH",
+      "name": "Jupiter Right-Vedh: Magha → Ashlesha (MUTUAL — Strong)",
+      "dir": -1,
+      "w": 1.8
+     },
+     {
+      "sec": "IMPORTANT COMBINATION BETWEEN DAY AND NAKSHTRA",
+      "name": "Tuesday + Sun nakshatra (U.Phalguni)",
+      "dir": 1,
+      "w": 1.6
+     },
+     {
+      "sec": "SUN WITH MARS",
+      "name": "Sun Trine (5-9) Mars",
+      "dir": 1,
+      "w": 1.58
+     },
+     {
+      "sec": "MERCURY WITH SATURN",
+      "name": "Mercury Square / Kendra (4-10) Saturn",
+      "dir": -1,
+      "w": 1.51
+     }
+    ]
+   },
+   "tech": {
+    "net": 1.5,
+    "dir": 1,
+    "fired": [
+     {
+      "sec": "CONCEPT OF TOTAL DAY",
+      "name": "Breached the Total Day Low, then crossed its High",
+      "dir": 1
+     }
+    ],
+    "setups": [
+     "Price is sitting on a square / cube level"
+    ],
+    "openAssumed": "last close"
+   },
+   "calls": {
+    "astroOnly": -1,
+    "techOnly": 1,
+    "techWithAstroFilter": 0,
+    "astroAndTech": 0
+   },
+   "vol": "quiet",
+   "graded": null,
+   "seq": 5,
+   "turns": [
+    {
+     "id": "DOW|astral|2026-12-24|2026-12-31|TURN",
      "source": "astral",
      "type": "TURN",
      "from": "2026-12-24",
@@ -91852,6 +91956,32 @@
   },
   {
    "source": "astral",
+   "inst": "DOW",
+   "made": "2026-12-22T20:21:03.405Z",
+   "asOf": "2026-12-22",
+   "at": "2027-01-30..2027-02-02",
+   "from": "2027-01-28",
+   "to": "2027-02-04",
+   "rawFrom": "2027-01-28",
+   "rawTo": "2027-02-04",
+   "type": "TURN",
+   "edge": false,
+   "hist": {
+    "n": 1788,
+    "rate": 0.464,
+    "base": 0.462
+   },
+   "reasons": [
+    "2027-01-30 Moon latitude at its southern extreme (−5.28°), turning North (book TOP; not proven — past hits ≈ random chance)",
+    "2027-02-01 Mercury latitude starts moving rapidly North (0.226°/day > 0.22°) (book TOP; not proven — past hits ≈ random chance)",
+    "2027-02-01 Mercury latitude crosses 0° South→North (book TOP; not proven — past hits ≈ random chance)",
+    "2027-02-02 Moon declination minimum (−27.71°) (book TURN; not proven — past hits ≈ random chance)"
+   ],
+   "id": "DOW|astral|2027-01-28|2027-02-04|TURN",
+   "graded": null
+  },
+  {
+   "source": "astral",
    "inst": "GOLD",
    "made": "2026-12-21T20:21:54.356Z",
    "asOf": "2026-12-21",
@@ -92056,165 +92186,6 @@
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-09T23:25:19.851Z",
-   "target": "2026-11-10",
-   "added": 1,
-   "turnsAdded": 1,
-   "graded": 1,
-   "turnsGraded": 0,
-   "dailyAdded": 0,
-   "dailyGraded": 0,
-   "vrAdded": 0,
-   "errors": [],
-   "targets": {
-    "NIFTY": "2026-11-10",
-    "BANKNIFTY": "2026-11-10",
-    "GOLD": "2026-11-10",
-    "SILVER": "2026-11-10",
-    "CRUDE": "2026-11-10",
-    "COPPER": "2026-11-10",
-    "NATGAS": "2026-11-10",
-    "DOW": "2026-11-10",
-    "SPX": "2026-09-21",
-    "NASDAQ": "2026-09-21"
-   },
-   "ms": {
-    "NIFTY": {
-     "astral": 20593,
-     "latlon": 15518,
-     "daily": 15312,
-     "vr": 10378
-    },
-    "BANKNIFTY": {
-     "astral": 584,
-     "latlon": 1470,
-     "daily": 1524,
-     "vr": 191
-    },
-    "GOLD": {
-     "astral": 577,
-     "latlon": 1305,
-     "daily": 1672,
-     "vr": 224
-    },
-    "SILVER": {
-     "astral": 580,
-     "latlon": 1630,
-     "daily": 1369,
-     "vr": 191
-    },
-    "CRUDE": {
-     "astral": 578,
-     "latlon": 1482,
-     "daily": 1863,
-     "vr": 202
-    },
-    "COPPER": {
-     "astral": 564,
-     "latlon": 1403,
-     "daily": 1784,
-     "vr": 211
-    },
-    "NATGAS": {
-     "astral": 572,
-     "latlon": 1942,
-     "daily": 1604,
-     "vr": 237
-    },
-    "DOW": {
-     "astral": 2071,
-     "latlon": 1350,
-     "daily": 2121,
-     "vr": 221
-    },
-    "SPX": {
-     "astral": 634,
-     "latlon": 1888,
-     "daily": 1630,
-     "vr": 220
-    },
-    "NASDAQ": {
-     "astral": 622,
-     "latlon": 1410,
-     "daily": 2210,
-     "vr": 239
-    }
-   },
-   "ahead": 5,
-   "aheadTargets": {
-    "NIFTY": [
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13",
-     "2026-11-16"
-    ],
-    "BANKNIFTY": [
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13",
-     "2026-11-16"
-    ],
-    "GOLD": [
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13",
-     "2026-11-16"
-    ],
-    "SILVER": [
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13",
-     "2026-11-16"
-    ],
-    "CRUDE": [
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13",
-     "2026-11-16"
-    ],
-    "COPPER": [
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13",
-     "2026-11-16"
-    ],
-    "NATGAS": [
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13",
-     "2026-11-16"
-    ],
-    "DOW": [
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13",
-     "2026-11-16"
-    ],
-    "SPX": [
-     "2026-09-21",
-     "2026-09-22",
-     "2026-09-23",
-     "2026-09-24",
-     "2026-09-25"
-    ],
-    "NASDAQ": [
-     "2026-09-21",
-     "2026-09-22",
-     "2026-09-23",
-     "2026-09-24",
-     "2026-09-25"
-    ]
-   }
-  },
   {
    "at": "2026-11-10T18:39:43.525Z",
    "target": "2026-11-10",
@@ -101579,6 +101550,165 @@
      "2026-12-24",
      "2026-12-25",
      "2026-12-28"
+    ],
+    "SPX": [
+     "2026-09-21",
+     "2026-09-22",
+     "2026-09-23",
+     "2026-09-24",
+     "2026-09-25"
+    ],
+    "NASDAQ": [
+     "2026-09-21",
+     "2026-09-22",
+     "2026-09-23",
+     "2026-09-24",
+     "2026-09-25"
+    ]
+   }
+  },
+  {
+   "at": "2026-12-22T20:21:03.405Z",
+   "target": "2026-12-23",
+   "added": 1,
+   "turnsAdded": 1,
+   "graded": 1,
+   "turnsGraded": 0,
+   "dailyAdded": 0,
+   "dailyGraded": 0,
+   "vrAdded": 0,
+   "errors": [],
+   "targets": {
+    "NIFTY": "2026-12-23",
+    "BANKNIFTY": "2026-12-23",
+    "GOLD": "2026-12-23",
+    "SILVER": "2026-12-23",
+    "CRUDE": "2026-12-23",
+    "COPPER": "2026-12-23",
+    "NATGAS": "2026-12-23",
+    "DOW": "2026-12-23",
+    "SPX": "2026-09-21",
+    "NASDAQ": "2026-09-21"
+   },
+   "ms": {
+    "NIFTY": {
+     "astral": 21281,
+     "latlon": 15447,
+     "daily": 15797,
+     "vr": 10922
+    },
+    "BANKNIFTY": {
+     "astral": 609,
+     "latlon": 1548,
+     "daily": 1455,
+     "vr": 201
+    },
+    "GOLD": {
+     "astral": 580,
+     "latlon": 1256,
+     "daily": 1598,
+     "vr": 214
+    },
+    "SILVER": {
+     "astral": 581,
+     "latlon": 1398,
+     "daily": 1636,
+     "vr": 183
+    },
+    "CRUDE": {
+     "astral": 580,
+     "latlon": 1797,
+     "daily": 1505,
+     "vr": 210
+    },
+    "COPPER": {
+     "astral": 576,
+     "latlon": 1427,
+     "daily": 1876,
+     "vr": 216
+    },
+    "NATGAS": {
+     "astral": 572,
+     "latlon": 1577,
+     "daily": 2007,
+     "vr": 245
+    },
+    "DOW": {
+     "astral": 2109,
+     "latlon": 1393,
+     "daily": 2161,
+     "vr": 228
+    },
+    "SPX": {
+     "astral": 635,
+     "latlon": 1823,
+     "daily": 1842,
+     "vr": 235
+    },
+    "NASDAQ": {
+     "astral": 643,
+     "latlon": 1479,
+     "daily": 2320,
+     "vr": 243
+    }
+   },
+   "ahead": 5,
+   "aheadTargets": {
+    "NIFTY": [
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "BANKNIFTY": [
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "GOLD": [
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "SILVER": [
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "CRUDE": [
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "COPPER": [
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "NATGAS": [
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "DOW": [
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-28",
+     "2026-12-29"
     ],
     "SPX": [
      "2026-09-21",
