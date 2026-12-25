@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T19:44:09Z",
+ "generated": "2026-12-25T17:32:50Z",
  "source": "upstox v3 historical-candle",
  "instruments": {
   "NIFTY": {
@@ -1176,9 +1176,9 @@
    },
    {
     "year": 2026,
-    "count": 18115,
+    "count": 18192,
     "from": "2026-01-01 09:15",
-    "to": "2026-12-23 15:35"
+    "to": "2026-12-24 15:35"
    }
   ],
   "BANKNIFTY": [
