@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-30T18:25:19.541Z",
+ "generated": "2026-12-30T20:45:10.848Z",
  "since": "2026-09-19",
  "lastGraded": "2026-12-30",
  "nDays": 71,
@@ -523,32 +523,32 @@
     "bullPctSameDays": 42.31,
     "vsBullPP": 7.69,
     "p": 0.163,
-    "aside": 7
+    "aside": 8
    },
    "techOnly": {
-    "n": 54,
+    "n": 55,
     "hits": 23,
-    "hitPct": 42.59,
+    "hitPct": 41.82,
     "ci95": [
-     30.33,
-     55.84
+     29.74,
+     54.97
     ],
-    "bullPctSameDays": 38.89,
-    "vsBullPP": 3.7,
+    "bullPctSameDays": 38.18,
+    "vsBullPP": 3.64,
     "p": 0.335,
     "aside": 5
    },
    "techWithAstroFilter": {
-    "n": 38,
+    "n": 39,
     "hits": 18,
-    "hitPct": 47.37,
+    "hitPct": 46.15,
     "ci95": [
-     32.48,
-     62.74
+     31.57,
+     61.43
     ],
-    "bullPctSameDays": 42.11,
-    "vsBullPP": 5.26,
-    "p": 0.309,
+    "bullPctSameDays": 41.03,
+    "vsBullPP": 5.13,
+    "p": 0.31,
     "aside": 21
    },
    "astroAndTech": {
@@ -562,24 +562,24 @@
     "bullPctSameDays": 43.75,
     "vsBullPP": 6.25,
     "p": 0.295,
-    "aside": 27
+    "aside": 28
    },
    "alwaysBullish": {
-    "n": 59,
+    "n": 60,
     "hits": 25,
-    "hitPct": 42.37,
+    "hitPct": 41.67,
     "ci95": [
-     30.61,
-     55.07
+     30.06,
+     54.27
     ]
    },
    "alwaysNeutral": {
-    "n": 59,
+    "n": 60,
     "hits": 8,
-    "hitPct": 13.56,
+    "hitPct": 13.33,
     "ci95": [
-     7.03,
-     24.54
+     6.91,
+     24.17
     ]
    }
   },
@@ -829,7 +829,7 @@
   },
   "DOW": {
    "quiet": {
-    "n": 50,
+    "n": 51,
     "meanRangePct": 1.13
    },
    "normal": {
@@ -1286,16 +1286,16 @@
   },
   "DOW": {
    "astral": {
-    "made": 64,
-    "graded": 36,
+    "made": 65,
+    "graded": 37,
     "pending": 28,
     "hits": 19,
-    "hitPct": 52.78,
+    "hitPct": 51.35,
     "ci95": [
-     37.01,
-     68.01
+     35.89,
+     66.55
     ],
-    "chancePct": 20.32,
+    "chancePct": 20.2,
     "p": 0,
     "typeN": 0,
     "typeOk": 0,
@@ -1524,7 +1524,7 @@
    "window3": 12.1,
    "pivots": 308,
    "from": "1998-01-02",
-   "to": "2026-12-29",
+   "to": "2026-12-30",
    "rule": ">=5% swing, >=10% major"
   },
   "SPX": {
@@ -2659,7 +2659,7 @@
   {
    "k": "DOW",
    "grp": "us",
-   "target": "2026-12-30"
+   "target": "2026-12-31"
   },
   {
    "k": "SPX",
@@ -2674,12 +2674,12 @@
  ],
  "skyNote": "the book engine reads the sky at 09:15 IST of the session date for every instrument, US and commodities included; no US-session time is modelled",
  "lastRun": {
-  "at": "2026-12-30T18:21:47.212Z",
+  "at": "2026-12-30T20:42:15.051Z",
   "target": "2026-12-31",
-  "added": 2,
-  "turnsAdded": 4,
-  "graded": 2,
-  "turnsGraded": 4,
+  "added": 1,
+  "turnsAdded": 1,
+  "graded": 1,
+  "turnsGraded": 1,
   "dailyAdded": 0,
   "dailyGraded": 0,
   "vrAdded": 0,
@@ -2692,70 +2692,70 @@
    "CRUDE": "2026-12-30",
    "COPPER": "2026-12-30",
    "NATGAS": "2026-12-30",
-   "DOW": "2026-12-30",
+   "DOW": "2026-12-31",
    "SPX": "2026-09-21",
    "NASDAQ": "2026-09-21"
   },
   "ms": {
    "NIFTY": {
-    "astral": 36464,
-    "latlon": 27274,
-    "daily": 27178,
-    "vr": 18640
+    "astral": 28775,
+    "latlon": 21495,
+    "daily": 21984,
+    "vr": 14817
    },
    "BANKNIFTY": {
-    "astral": 834,
-    "latlon": 2506,
-    "daily": 2455,
-    "vr": 318
+    "astral": 727,
+    "latlon": 2062,
+    "daily": 2038,
+    "vr": 258
    },
    "GOLD": {
-    "astral": 765,
-    "latlon": 2133,
-    "daily": 2544,
-    "vr": 345
+    "astral": 683,
+    "latlon": 1728,
+    "daily": 2197,
+    "vr": 288
    },
    "SILVER": {
-    "astral": 770,
-    "latlon": 2731,
-    "daily": 2288,
-    "vr": 323
+    "astral": 692,
+    "latlon": 2200,
+    "daily": 2013,
+    "vr": 248
    },
    "CRUDE": {
-    "astral": 785,
-    "latlon": 2502,
-    "daily": 2834,
-    "vr": 391
+    "astral": 694,
+    "latlon": 2111,
+    "daily": 2493,
+    "vr": 318
    },
    "COPPER": {
-    "astral": 769,
-    "latlon": 2371,
-    "daily": 3022,
-    "vr": 357
+    "astral": 686,
+    "latlon": 2026,
+    "daily": 2533,
+    "vr": 289
    },
    "NATGAS": {
-    "astral": 778,
-    "latlon": 3069,
-    "daily": 2590,
-    "vr": 382
+    "astral": 690,
+    "latlon": 2586,
+    "daily": 2240,
+    "vr": 328
    },
    "DOW": {
-    "astral": 3463,
-    "latlon": 2305,
-    "daily": 3331,
-    "vr": 399
+    "astral": 2819,
+    "latlon": 1919,
+    "daily": 2931,
+    "vr": 354
    },
    "SPX": {
-    "astral": 853,
-    "latlon": 2943,
-    "daily": 2679,
-    "vr": 378
+    "astral": 749,
+    "latlon": 2546,
+    "daily": 2412,
+    "vr": 319
    },
    "NASDAQ": {
-    "astral": 861,
-    "latlon": 2489,
-    "daily": 3407,
-    "vr": 392
+    "astral": 764,
+    "latlon": 2105,
+    "daily": 3115,
+    "vr": 328
    }
   },
   "ahead": 5,
@@ -2810,11 +2810,11 @@
     "2027-01-05"
    ],
    "DOW": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-04",
-    "2027-01-05"
+    "2027-01-05",
+    "2027-01-06"
    ],
    "SPX": [
     "2026-09-21",
